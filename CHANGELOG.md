@@ -4,7 +4,7 @@ All notable changes to `Create PHP Package` will be documented in this file.
 
 ## Unreleased
 
-- The minimum PHP version is now 8.3. CI tests PHP 8.3, 8.4 and 8.5.
+- The minimum PHP version is now 8.4. CI tests PHP 8.4 and 8.5.
 - `Path_Dispatch::add_query_var()` now returns the value unchanged when `query_vars` passes something other than an array, instead of throwing a type error.
 
 ## v1.1.0

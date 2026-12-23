@@ -15,7 +15,7 @@
     ],
     "homepage": "https://github.com/alleyinteractive/wp-path-dispatch",
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "alleyinteractive/composer-wordpress-autoloader": "^1.0"
     },
     "require-dev": {
